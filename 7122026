@@ -1,0 +1,25 @@
+num = int(input("Enter numbers till 0:"))
+
+if num == 0:
+    print("No data")
+else:
+    chetni = 0
+    nechetni = 0
+    nai_malko = num
+    broi_nai_malko = 0
+
+    while num != 0:
+        if num % 2 == 0:
+            chetni = chetni + 1
+        else:
+            nechetni = nechetni + 1
+        if num < nai_malko:
+            nai_malko = num
+            broi_nai_malko = 1
+        elif num == nai_malko:
+            broi_nai_malko = broi_nai_malko + 1
+        num = int(input())
+    print("Even:",chetni)
+    print("Odd:",nechetni)
+    print("Lowest number:", nai_malko)
+    print("Count of lowest number", broi_nai_malko)

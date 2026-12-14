@@ -1,0 +1,39 @@
+n = int(input("Enter number n:"))
+if n <= 0:
+    print("Invalid number")
+else:
+    print("You will have to enter %d more numbers below" %n)
+    count_k = 0
+    digit = 0
+    sum = 0
+    sums = 0
+    max = 0
+    shtast = False
+    for i in range(1,n+1):
+        b = int(input())
+        org = b
+        if b%10 == 0:
+            count_k = count_k+1
+        else:
+            sums = sums+b
+        while b > 0:
+            digit = b%10
+            sum = sum + digit
+            b = b//10
+        if sum%2 == 0:
+            if max<sum:
+                max = org
+                shtast = True
+        sum = 0
+    if count_k == n:
+        print("No unround numbers")
+        print("Max:",max)
+        
+    elif shtast == False:
+        print("No happy numbers")
+        print("Count:",count_k)
+    else:
+        sredno = sums/(n-count_k)
+        print("Max:",max)
+        print("Count", count_k)
+        print("Average", sredno)

@@ -1,0 +1,14 @@
+n = int(input("Enter n:"))
+if n<1 or n>10:
+    print("Invalid number")
+else:
+    count = 0
+    sum = 0
+    for i in range(1, 11):
+        res = n*i
+        if res%2 == 0:
+            count = count + 1
+        sum = sum + res
+        print(f"{n} x {i} = {res}")
+    print("Even results:",count)
+    print("Sum of results:",sum)

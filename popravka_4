@@ -1,0 +1,19 @@
+grade = int(input("Enter grades (From 2 to 6, 0 to end entering):"))
+if grade == 0 or grade < 2 or grade > 6:
+    print("No grades inputted")
+else:
+    sum = 0
+    count = 0
+    shest = 0
+    while grade != 0:
+        if grade < 2 or grade > 6:
+            print("Invalid input")
+        else:
+            sum = sum + grade
+            count = count + 1
+            if grade == 6:
+                shest = shest+1
+        grade = int(input())
+    avg = sum/count
+    print("Average:",avg)
+    print("Shestici:", shest)

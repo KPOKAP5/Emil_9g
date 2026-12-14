@@ -1,0 +1,23 @@
+n = int(input("Enter number:"))
+sum = 0
+b = n
+count = 0
+max = n%10
+harshad = False
+while n > 0:
+    a = n%10
+    if a>max:
+        max = a
+    sum = sum + a
+    count = count + 1
+    n = n//10
+if b%sum == 0:
+    harshad = True
+print("Amount of numbers:",count)
+print("Biggest number", max)
+print("Sum of numbers", sum)
+if harshad:
+    print("The number is a Harshad's number.")
+else:
+    print("The number isn't a Harshad's number.")
+

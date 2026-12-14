@@ -1,0 +1,18 @@
+n = int(input("Enter n:"))
+if n <= 0:
+    print("Invalid input")
+else:
+    count_p = 0
+    count_ot = 0
+    count_o = 0
+    for i in range(1,n+1):
+        a = int(input("Enter one more number:"))
+        if a<0:
+            count_ot = count_ot + 1
+        elif a>0:
+            count_p = count_p + 1
+        else:
+            count_o = count_o + 1
+    print("Positive:",count_p)
+    print("Negative:",count_ot)
+    print("Zeros:",count_o)
